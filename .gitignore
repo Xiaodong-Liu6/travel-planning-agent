@@ -1,0 +1,30 @@
+# ============ 密钥与本地配置（务必不要提交） ============
+config.json
+config - 副本.json
+config*.json.bak
+
+# ============ Python ============
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ============ 日志 ============
+*.log
+botpy.log*
+
+# ============ 运行时会话数据（含用户对话，注意隐私） ============
+workspace/
+workspac/
+
+# ============ 数据库（由 init_db.py 生成） ============
+travel.db
+*.db-journal
+
+# ============ 编辑器 / 系统 ============
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
